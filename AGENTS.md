@@ -23,6 +23,6 @@ This is a standalone library with no CLI entrypoint. Apply the parent Rust proje
 - Use RustFFT directly for transforms. The maintained rusty-chromaprint compressor is used directly; its incomplete fingerprint presets are unsuitable for the full pipeline.
 - Keep audio history bounded. Fingerprint accumulation may grow until the caller clears it.
 - Always divide wide multichannel sums before narrowing. Merge segments only when adjacent in both recordings.
-- Use behavioral golden fixtures, red/green development, a disabled-implementation regression check, and at least 90% line coverage. Any runtime code change requires a corresponding test-file change.
+- For executable behavior changes, add or update meaningful behavioral tests and apply the coverage scope and metrics in the `programming` skill. Use behavioral golden fixtures, red/green development, and a disabled-implementation regression check.
 - Keep evidence in `.tmp/`. Keep standing policy here, updating it in place; keep assignments, progress, and test-run history outside this file.
 - Retain algorithm and fixture copyright notices. Never publish packages, releases, or tags without explicit user authorization.
